@@ -12,7 +12,7 @@ android {
         applicationId = "com.yidianmofa.starpool.underwater"
         minSdk = 35
         targetSdk = 35
-        versionCode = 28
+        versionCode = 29
         versionName = "1.27-surface-light"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
